@@ -1,0 +1,5 @@
+{
+  "name": "SylvaField: Forest Inventory",
+  "description": "A professional-grade field data collection and management suite for foresters and researchers.",
+  "requestFramePermissions": ["geolocation", "microphone"]
+}
